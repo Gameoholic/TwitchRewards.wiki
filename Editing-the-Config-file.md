@@ -35,7 +35,7 @@ Some rewards have additional parameters which are explained below along with exa
 Gives a potion effect to the player.
 
 **Parameters:**
-* `Effect`: Specifies the type of potion effect to give to the player. It must be set to a value from [PotionEffectType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) or `RANDOM`. Example: `DARKNESS`, `SPEED`, `RANDOM`.
+* `Effect`: Specifies the type of potion effect to give to the player. It must be set to a value from [PotionEffectType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) or `RANDOM`. Examples: `DARKNESS`, `SPEED`, `RANDOM`.
 * `Duration`: This parameter specifies the duration of the potion effect in seconds. It must be set to a positive number or `RANDOM`.
 * `Amplifier`: This parameter specifies the strength of the potion effect. It must be set to a number between 1-255 or `RANDOM`.
 
@@ -53,7 +53,7 @@ This would give the player a random potion effect for 30 seconds with an amplifi
 Gives an item to the player.
 
 **Parameters:**
-* `Item`: Specifies the item to give to the player. It must be a valid Material value from [Bukkit Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or `RANDOM` to randomly select an item. Example: `DIAMOND_SWORD`, `APPLE`, `RANDOM`.
+* `Item`: Specifies the item to give to the player. It must be a valid Material value from [Bukkit Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or `RANDOM`. Examples: `DIAMOND_SWORD`, `APPLE`, `RANDOM`.
 
 **Example:**
 ```
