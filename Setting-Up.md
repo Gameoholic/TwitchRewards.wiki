@@ -11,7 +11,7 @@ After editing the config file, use `/reload` to apply the changes. If all goes w
 
 ![dIxxytT - Imgur](https://user-images.githubusercontent.com/30177004/233657165-9207c1b7-ccda-4b69-a844-05427f9892fc.png)
 
-If you received an error instead, see [Handling Errors](Handling Errors).
+asd
 
 You may test redeems by doing `/testredeem <redeem title>`
 
