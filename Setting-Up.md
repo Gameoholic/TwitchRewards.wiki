@@ -53,3 +53,10 @@ For example: `/setredeemplayer Gameoholic_ Alex123`. In this case, both `Gameoho
 ![image](https://user-images.githubusercontent.com/30177004/233662724-e7753aec-ba35-4ca4-abbf-f9672c4ff915.png)
 
 If you received an error instead, see (Handling Errors).
+
+
+And that's it! The plugin is now linked to your Twitch channel and redeems should come through.
+
+If you want to stop redeems, change the redeem players, or modify the config, please restart the server for the changes to take effect. The Client ID, Access Token, streamer username and Minecraft username will be saved, so there's no need to go through the set-up process every time.
+
+See (Commands) for more information.
