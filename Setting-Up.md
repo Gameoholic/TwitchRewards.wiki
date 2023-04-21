@@ -20,4 +20,22 @@ Upon running the command `/startredeems` for the first time you'll receive the f
 
 ![image](https://user-images.githubusercontent.com/30177004/233658102-d227632c-70b4-4aac-9aa2-2518b870782d.png)
 
+Follow the instructions on-screen.
+
+![vXEevLA - Imgur](https://user-images.githubusercontent.com/30177004/233658923-7ee9f0dd-c636-4525-a29b-3e877a6609d9.png)
+
+a
+
+![image](https://user-images.githubusercontent.com/30177004/233659060-5ceda4ac-03f7-4e8f-b0c0-42ac3cb67ff4.png)
+
+b
+
+![image](https://user-images.githubusercontent.com/30177004/233659227-8d4f7b29-da2a-4b23-b9e2-d23974b8af24.png)
+
+das
+
+![image](https://user-images.githubusercontent.com/30177004/233659355-6f8caa06-f1a5-47be-9a31-4339667e91a0.png)
+
+
+asd
 
