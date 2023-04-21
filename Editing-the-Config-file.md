@@ -130,8 +130,54 @@ Teleports the player to the sky and makes them clutch with an item.
 
 **Example:**
 ```
-- Lock my hotbar slot for 15 seconds
-    - Reward: LockInventorySlot
-    - Time: 15
+- Make me clutch
+    - Reward: ClutchChallenge
+    - ClutchItem: RANDOM
+    - Height: 100
 ```
-This would prevent the player from switching their selected hotbar slot for 15 seconds.
+This would teleport the player 100 blocks up and give them a random item to clutch with.
+
+### GodMode
+Makes the player invulnerable to damage for a specified amount of time.
+
+**Parameters:**
+
+* `GodModeDuration`: Specifies the amount of time in seconds to make the player invulnerable. It must be set to a positive number or `RANDOM`.
+
+**Example:**
+```
+- God Mode
+    - Reward: GodMode
+    - GodModeDuration: 10
+```
+This would make the player invulnerable for 10 seconds.
+
+### Flight
+Makes the player able to fly for a specified amount of time.
+
+**Parameters:**
+
+* `FlightDuration`: Specifies the amount of time in seconds to allow the player to fly. It must be set to a positive number or RANDOM.
+
+**Example:**
+```
+- Give me flight
+    - Reward: Flight
+    - FlightDuration: 20
+```
+This would allow the player to fly for 20 seconds.
+
+### NoCrafting
+Makes the player unable to craft for a specified amount of time.
+
+**Parameters:**
+
+* `FlightDuration`: Specifies the amount of time in seconds to make the player unable to craft. It must be set to a positive number or `RANDOM`.
+
+**Example:**
+```
+- No crafting
+    - Reward: NoCrafting
+    - NoCraftingDuration: 50
+```
+This would make the player unable to craft for 50 seconds.
