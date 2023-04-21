@@ -10,7 +10,8 @@ The redeems are formatted as follows:
   - Parameter2: Value
 ```
 `RewardTitle` must match the reward title on your Twitch channel.
-The RewardType value must be selected from the following list of rewards:
+
+`RewardType` must be selected from the following list of rewards:
 * SpawnEntity
 * PotionEffect
 * Launch
