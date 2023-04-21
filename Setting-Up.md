@@ -11,7 +11,7 @@ After editing the config file, use `/reload` to apply the changes. If all goes w
 
 ![dIxxytT - Imgur](https://user-images.githubusercontent.com/30177004/233657165-9207c1b7-ccda-4b69-a844-05427f9892fc.png)
 
-If you received an error instead, see (Handling Errors).
+If you received an error instead, see [Handling Errors](Handling Errors).
 
 You may test redeems by doing `/testredeem <redeem title>`
 
@@ -52,11 +52,11 @@ For example: `/setredeemplayer Gameoholic_ Alex123`. In this case, both `Gameoho
 7. Run `/startredeems`. If all goes well, you will receive a message like this:
 ![image](https://user-images.githubusercontent.com/30177004/233662724-e7753aec-ba35-4ca4-abbf-f9672c4ff915.png)
 
-If you received an error instead, see (Handling Errors).
+If you received an error instead, see [Handling Errors](Handling Errors).
 
 
 **And that's it! The plugin is now linked to your Twitch channel and redeems should come through.**
 
 If you want to stop redeems, change the redeem players, or modify the config, please restart the server for the changes to take effect. The Client ID, Access Token, streamer username and Minecraft username will be saved, so there's no need to go through the set-up process every time.
 
-See (Commands) for more information.
+See [Commands](Commands) for more information.
