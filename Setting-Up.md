@@ -32,12 +32,15 @@ Follow the instructions on-screen:
 
 ![image](https://user-images.githubusercontent.com/30177004/233659060-5ceda4ac-03f7-4e8f-b0c0-42ac3cb67ff4.png)
 
-4. Click `Generate Token` and click `Authorize`
+4. Click `Generate Token` then click `Authorize`
 
 ![image](https://user-images.githubusercontent.com/30177004/233659227-8d4f7b29-da2a-4b23-b9e2-d23974b8af24.png)
 
 ![image](https://user-images.githubusercontent.com/30177004/233659355-6f8caa06-f1a5-47be-9a31-4339667e91a0.png)
 
+5. Copy the `ACCESS TOKEN` and `CLIENT ID` to your clipboard
 
-asd
+![image](https://user-images.githubusercontent.com/30177004/233660872-b1147f9c-e5fa-4c3c-a9b9-20aafd986e7f.png)
+
+Run `/setclientid <client ID here>` and `/setaccesstoken <access token here>`.
 
