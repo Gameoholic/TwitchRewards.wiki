@@ -1,6 +1,7 @@
 # Redeems Guide
 
 The `config.yml` file is located in `plugins\TwitchRewards`. Open it with your favorite text editor.
+
 For examples on config files go to the RedeemTemplates folder (it's in the source code). The plugin generates a config file with some redeems by default.
 
 The redeems are formatted as follows:
