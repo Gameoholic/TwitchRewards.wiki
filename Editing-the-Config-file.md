@@ -31,7 +31,7 @@ The redeems are formatted as follows:
 
 Some rewards have additional parameters which are explained below along with examples.
 
-# Rewards
+# Reward Types
 
 ### PotionEffect
 Gives a potion effect to the player.
