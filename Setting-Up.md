@@ -11,6 +11,8 @@ After editing the config file, use `/reload` to apply the changes. If all goes w
 
 ![dIxxytT - Imgur](https://user-images.githubusercontent.com/30177004/233657165-9207c1b7-ccda-4b69-a844-05427f9892fc.png)
 
+(Don't worry about the warning, it only applies if you've ran `/startredeems` before)
+
 If you received an error instead, see [Handling Errors](https://github.com/Gameoholic/TwitchRewards/wiki/Handling-Errors).
 
 You may test redeems by doing `/testredeem <redeem title>`
