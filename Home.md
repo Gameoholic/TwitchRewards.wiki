@@ -25,8 +25,6 @@ Used by Streamer mightybrothers1: https://twitter.com/mightybrothers2/status/164
 ---
 See [Setting Up](https://github.com/Gameoholic/TwitchRewards/wiki/Setting-Up)
 
-Additional articles: [Commands](https://github.com/Gameoholic/TwitchRewards/wiki/Commands)
-
 **Support**
 ---
 **If you require support or need help setting up the plugin, feel free to message me on Discord: Gameoholic#8987. If you found an issue or have a suggestion open an Issue thread or message me.**
