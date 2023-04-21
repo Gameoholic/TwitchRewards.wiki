@@ -1,6 +1,26 @@
-Welcome to the TwitchRewards wiki!
+**Twitch Rewards**
 
-How to use the plugin:
+A 1.19 Spigot plugin designed for streamers who want to engage their audience. Allows you to create custom channel redeems that affect you in-game. It's easy and configurable.
 
-First, create redeems on your Twitch channel. Their titles and descriptions can be whatever you want.
-Then edit the configuration file (located in Plugins/TwitchRewards/config.yml) to match your redeems.
+
+**Showcase**
+
+Plugin showcase video: https://youtu.be/quovjhnDzT0
+
+Used by Streamer mightybrothers1: https://twitter.com/mightybrothers2/status/1646272304022802439
+
+
+**Features**
+---
++ Easy to set up
+    - Just one command is all it takes! (almost)
++ 14 configurable reward types
++ Affect multiple players at the same time
+    - You may select multiple players to be affected by redeems, or only yourself!
+
+*And with more to come..*
+
+
+**Setting up**
+---
+test
