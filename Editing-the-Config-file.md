@@ -68,8 +68,8 @@ Spawns a mob on the player.
 
 **Parameters:**
 
-* Entity: Specifies the type of entity to spawn on the player. It must be set to a value from [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) or `RANDOM`. Examples: `ZOMBIE`, `CREEPER`, `RANDOM`.
-* Count: Specifies the number of entities to spawn on the player. It must be set to a positive number or `RANDOM`.
+* `Entity`: Specifies the type of entity to spawn on the player. It must be set to a value from [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) or `RANDOM`. Examples: `ZOMBIE`, `CREEPER`, `RANDOM`.
+* `Count`: Specifies the number of entities to spawn on the player. It must be set to a positive number or `RANDOM`.
 
 **Example:**
 ```
@@ -79,3 +79,18 @@ Spawns a mob on the player.
     - Count: 3
 ```
 This would spawn 3 random mobs on the player.
+
+### Launch
+Launches the player in a random direction.
+
+**Parameters:**
+
+* `Velocity`: Specifies the velocity at which to launch the player. It must be set to a number or `RANDOM`.
+
+**Example:**
+```
+- Launch me in a random direction!
+    - Reward: Launch
+    - Velocity: RANDOM
+```
+This would launch the player in a random direction with a random velocity.
