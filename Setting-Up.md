@@ -4,4 +4,4 @@ See [Editing the Config file](Home).
 
 # Plugin installation
 The plugin is on 1.19 and requires a Spigot server. To download the `.jar` file go to [the Releases page](https://github.com/Gameoholic/TwitchRewards/releases) and download the latest version.
-Put the `.jar` file in your plugins folder, and restart your server. If all works you should be able to run the command `/startredeems`
+Put the `.jar` file in your plugins folder, and restart your server. To see if the plugin is installed try running the command `/startredeems`.
