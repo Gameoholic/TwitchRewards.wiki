@@ -57,6 +57,6 @@ If you received an error instead, see [Handling Errors](https://github.com/Gameo
 
 **And that's it! The plugin is now linked to your Twitch channel and redeems should come through.**
 
-If you want to stop redeems, change the redeem players, or modify the config, please restart the server for the changes to take effect. The Client ID, Access Token, streamer username and Minecraft username will be saved, so there's no need to go through the set-up process every time.
+This process only needs to be done once. If you restart the server just run `/startredeems` again :)
 
 See [Commands](Commands) for more information.
