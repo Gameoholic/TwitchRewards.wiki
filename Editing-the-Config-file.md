@@ -28,7 +28,7 @@ The RewardType value must be selected from the following list of rewards:
 
 Some rewards have additional parameters which are explained below along with examples.
 
-# Rewards
+## Rewards
 
 ### PotionEffect
 This redeem gives a potion effect to the player.
