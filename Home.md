@@ -25,7 +25,7 @@ Used by Streamer mightybrothers1: https://twitter.com/mightybrothers2/status/164
 ---
 See [Setting Up](https://github.com/Gameoholic/TwitchRewards/wiki/Setting-Up)
 
-Additional articles: (Commands)
+Additional articles: [Commands](https://github.com/Gameoholic/TwitchRewards/wiki/Commands)
 
 **Support**
 
