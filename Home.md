@@ -25,7 +25,7 @@ Used by Streamer mightybrothers1: https://twitter.com/mightybrothers2/status/164
 ---
 See [Setting Up](https://github.com/Gameoholic/TwitchRewards/wiki/Setting-Up)
 
-**Important: Please avoid using `/reload` after running `/startredeems`, it's not fully supported and may lead to issues. **
+**Important: Please avoid using `/reload` after running `/startredeems`, it's not fully supported and may lead to issues.**
 
 # Support
 ---
