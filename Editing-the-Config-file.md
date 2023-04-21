@@ -4,11 +4,12 @@ The `config.yml` file is located in `plugins\TwitchRewards`. Open it with your f
 
 The redeems are formatted as follows:
 ```
-- RedeemTitle1
+- RedeemTitle
   - Reward: RewardType
   - Parameter1: Value
   - Parameter2: Value
 ```
+`RewardTitle` must match the reward title on your Twitch channel.
 The RewardType value must be selected from the following list of rewards:
 * SpawnEntity
 * PotionEffect
