@@ -3,4 +3,4 @@ Before setting up the plugin, you must edit the *config* file to set your redeem
 See [Editing the Config file](Home).
 
 # Plugin installation
-The plugin is on 1.19 and requires a Spigot server. To download the `.jar` file go to [the Releases page](https://github.com/Gameoholic/TwitchRewards) and download the latest version.
+The plugin is on 1.19 and requires a Spigot server. To download the `.jar` file go to [the Releases page](https://github.com/Gameoholic/TwitchRewards/releases) and download the latest version.
