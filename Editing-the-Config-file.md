@@ -89,8 +89,49 @@ Launches the player in a random direction.
 
 **Example:**
 ```
-- Launch me in a random direction!
+- Launch me!
     - Reward: Launch
     - Velocity: RANDOM
 ```
 This would launch the player in a random direction with a random velocity.
+
+### DropInventory
+Drops the player's entire inventory.
+
+**Example:**
+```
+- Drop my inventory!
+    - Reward: DropInventory
+```
+This would drop the player's entire inventory.
+
+### LockInventorySlot
+Prevents the player from switching their selected hotbar slot for a specified amount of time.
+
+**Parameters:**
+
+* `Time`: Specifies the amount of time in seconds to lock the hotbar slot. It must be set to a positive number or `RANDOM`.
+
+**Example:**
+```
+- Lock my hotbar slot for 15 seconds
+    - Reward: LockInventorySlot
+    - Time: 15
+```
+This would prevent the player from switching their selected hotbar slot for 15 seconds.
+
+### ClutchChallenge
+Teleports the player to the sky and makes them clutch with an item.
+
+**Parameters:**
+
+* `ClutchItem`: Specifies the type of item to give to the player to clutch with. It must be set to a value from [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or `RANDOM`.
+* `Height`: Specifies the height in blocks to teleport the player to the sky. It must be set to a positive number or `RANDOM`.
+
+**Example:**
+```
+- Lock my hotbar slot for 15 seconds
+    - Reward: LockInventorySlot
+    - Time: 15
+```
+This would prevent the player from switching their selected hotbar slot for 15 seconds.
