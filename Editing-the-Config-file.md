@@ -34,5 +34,5 @@ Some rewards have additional parameters which are explained below along with exa
 This redeem gives a potion effect to the player.
 Parameters:
 * `Effect`: This parameter specifies the type of potion effect to give to the player. It must be set to a value from [PotionEffectType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) or `RANDOM`.
-* `Duration`: This parameter specifies the duration of the potion effect in seconds. It must be set to a positive number or RANDOM.
-* `Amplifier`: This parameter specifies the strength of the potion effect. It must be set to a positive number or RANDOM.
+* `Duration`: This parameter specifies the duration of the potion effect in seconds. It must be set to a positive number or `RANDOM`.
+* `Amplifier`: This parameter specifies the strength of the potion effect. It must be set to a number between 1-255 or `RANDOM`.
