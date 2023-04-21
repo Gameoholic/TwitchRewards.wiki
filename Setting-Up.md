@@ -9,4 +9,4 @@ See [Editing the Config file](Home).
 
 After editing the config file, use `/reload` to apply the changes. If all goes well, you will see this message in chat: 
 
-![https://imgur.com/a/v5zQ9i4](https://imgur.com/a/v5zQ9i4)
+![dIxxytT - Imgur](https://user-images.githubusercontent.com/30177004/233657165-9207c1b7-ccda-4b69-a844-05427f9892fc.png)
