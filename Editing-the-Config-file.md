@@ -62,3 +62,19 @@ Gives an item to the player.
    - Item: DIAMOND_SWORD
 ```
 This would give the player a diamond sword when the redeem is used.
+
+### SpawnEntity
+Spawns a mob on the player.
+
+**Parameters:**
+Entity: Specifies the type of entity to spawn on the player. It must be set to a value from [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) or `RANDOM`. Examples: `ZOMBIE`, `CREEPER`, `RANDOM`.
+Count: Specifies the number of entities to spawn on the player. It must be set to a positive number or `RANDOM`.
+
+**Example:**
+```
+- Spawn a random mob on me!
+    - Reward: SpawnEntity
+    - Entity: RANDOM
+    - Count: 3
+```
+This would spawn 3 random mobs on the player.
