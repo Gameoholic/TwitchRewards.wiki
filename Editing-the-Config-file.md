@@ -181,3 +181,48 @@ Makes the player unable to craft for a specified amount of time.
     - NoCraftingDuration: 50
 ```
 This would make the player unable to craft for 50 seconds.
+
+### NoBreaking
+Makes the player unable to break blocks for a specified amount of time.
+
+**Parameters:**
+
+* `NoBreakingDuration`: Specifies the amount of time in seconds to make the player unable to break blocks. It must be set to a positive number or `RANDOM`.
+
+**Example:**
+```
+- No breaking
+    - Reward: NoBreaking
+    - NoBreakingDuration: 30
+```
+This would make the player unable to break blocks for 30 seconds.
+
+### NoPlacing
+Makes the player unable to place blocks for a specified amount of time.
+
+**Parameters:**
+
+* `NoPlacingDuration`: Specifies the amount of time in seconds to make the player unable to place blocks. It must be set to a positive number or `RANDOM`.
+
+**Example:**
+```
+- No placing
+    - Reward: NoPlacing
+    - NoPlacingDuration: 60
+```
+This would make the player unable to place blocks for 60 seconds.
+
+### AddToWhitelist
+Adds the player to the server's whitelist for a specified amount of time.
+
+**Parameters:**
+
+* `WhitelistDuration`: Specifies the amount of time in seconds to add the player to the server's whitelist. It must be set to a positive number or `RANDOM`.
+
+**Example:**
+```
+- Add to whitelist
+    - Reward: AddToWhitelist
+    - WhitelistDuration: 300
+```
+This would make the player unable to place blocks for 5 minutes.
