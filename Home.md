@@ -23,7 +23,7 @@ Used by Streamer mightybrothers1: https://twitter.com/mightybrothers2/status/164
 
 **How to use**
 ---
-See (Setting Up)
+See [Setting Up](https://github.com/Gameoholic/TwitchRewards/wiki/Setting-Up)
 
 Additional articles: (Commands)
 
