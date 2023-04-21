@@ -225,4 +225,4 @@ Adds the player to the server's whitelist for a specified amount of time.
     - Reward: AddToWhitelist
     - WhitelistDuration: 300
 ```
-This would make the player unable to place blocks for 5 minutes.
+This would add the player to the server's whitelist for 5 minutes.
