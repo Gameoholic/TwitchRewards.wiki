@@ -8,4 +8,5 @@ Before setting up the plugin, you must edit the *config* file to set your redeem
 See [Editing the Config file](Home).
 
 After editing the config file, use `/reload` to apply the changes. If all goes well, you will see this message in chat: 
+
 ![](https://imgur.com/a/Ps9CZx7)
