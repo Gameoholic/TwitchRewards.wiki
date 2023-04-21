@@ -52,7 +52,7 @@ For example: `/setredeemplayer Gameoholic_ Alex123`. In this case, both `Gameoho
 7. Run `/startredeems`. If all goes well, you will receive a message like this:
 ![image](https://user-images.githubusercontent.com/30177004/233662724-e7753aec-ba35-4ca4-abbf-f9672c4ff915.png)
 
-[Handling Errors](https://github.com/Gameoholic/TwitchRewards/wiki/Handling-Errors)
+If you received an error instead, see [Handling Errors](https://github.com/Gameoholic/TwitchRewards/wiki/Handling-Errors).
 
 
 **And that's it! The plugin is now linked to your Twitch channel and redeems should come through.**
