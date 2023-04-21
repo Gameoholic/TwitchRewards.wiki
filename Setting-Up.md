@@ -10,3 +10,10 @@ See [Editing the Config file](Home).
 After editing the config file, use `/reload` to apply the changes. If all goes well, you will see this message in chat: 
 
 ![dIxxytT - Imgur](https://user-images.githubusercontent.com/30177004/233657165-9207c1b7-ccda-4b69-a844-05427f9892fc.png)
+
+If you got an error, make sure there are no typos in the config file. Otherwise, feel free to DM me on Discord for help: Gameoholic#8987
+
+You may test redeems by doing `/testredeem <redeem title>`
+
+# Linking to Twitch
+dasd
