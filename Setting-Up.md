@@ -5,7 +5,7 @@ Put the `.jar` file in your plugins folder, and restart your server. To see if t
 # Customizing your redeems
 Before setting up the plugin, you must edit the *config* file to set your redeems and customize them.
 
-See [Editing the Config file](Home).
+See [Editing the Config file](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file)
 
 After editing the config file, use `/reload` to apply the changes. If all goes well, you will see this message in chat: 
 
