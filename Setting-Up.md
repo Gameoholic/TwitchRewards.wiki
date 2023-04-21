@@ -11,7 +11,7 @@ After editing the config file, use `/reload` to apply the changes. If all goes w
 
 ![dIxxytT - Imgur](https://user-images.githubusercontent.com/30177004/233657165-9207c1b7-ccda-4b69-a844-05427f9892fc.png)
 
-If you got an error, make sure there are no typos in the config file. Otherwise, feel free to DM me on Discord for help: Gameoholic#8987
+If you received an error instead, see (Handling Errors).
 
 You may test redeems by doing `/testredeem <redeem title>`
 
@@ -48,3 +48,8 @@ Run `/setclientid <client ID here>` and `/setaccesstoken <access token here>`.
 
 If you want multiple players to be affected by the redeems, run `/setredeemplayer <Minecraft usernames here, separated by spaces>`.
 For example: `/setredeemplayer Gameoholic_ Alex123`. In this case, both `Gameoholic_` and `Alex123` will be affected by redeems.
+
+7. Run `/startredeems`. If all goes well, you will receive a message like this:
+![image](https://user-images.githubusercontent.com/30177004/233662724-e7753aec-ba35-4ca4-abbf-f9672c4ff915.png)
+
+If you received an error instead, see (Handling Errors).
