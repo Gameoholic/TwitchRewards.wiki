@@ -1,0 +1,1 @@
+The config file for the plugin is located under `plugins\TwitchRewards`
