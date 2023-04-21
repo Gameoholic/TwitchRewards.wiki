@@ -41,4 +41,4 @@ Pauses the Twitch Client. **WARNING: This command isn't fully supported yet, it'
 ## /testredeem
 Usage: /testredeem <redeem title>
 
-Tests one of the redeems.
+Activates the specified redeem.
