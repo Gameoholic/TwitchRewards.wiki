@@ -61,6 +61,6 @@ If you received an error instead, see [Handling Errors](https://github.com/Gameo
 
 This process only needs to be done once. If you restart the server just run `/startredeems` again :)
 
-_Note: If you want to change the streamer, target another player or make changes to the config file, you must restart the servers for the changes to take effect._
+_Note: If you want to change the streamer, target another player or make changes to the config file, you must restart the server for the changes to take effect._
 
 See [Commands](Commands) for more information.
