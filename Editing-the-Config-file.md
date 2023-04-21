@@ -30,7 +30,7 @@ Some rewards have additional parameters which are explained below along with exa
 
 # Rewards
 
-## PotionEffect
+### PotionEffect
 This redeem gives a potion effect to the player.
 Parameters:
 * `Effect`: This parameter specifies the type of potion effect to give to the player. It must be set to a value from the [PotionEffectType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) class or RANDOM.
