@@ -40,7 +40,6 @@ Gives a potion effect to the player.
 * `Amplifier`: This parameter specifies the strength of the potion effect. It must be set to a number between 1-255 or `RANDOM`.
 
 **Example:**
-To give the player a random effect for 30 seconds with an amplifier of 2, you would use the following redeem:
 ```
 - Give me a random potion effect!
     - Reward: PotionEffect
@@ -48,6 +47,7 @@ To give the player a random effect for 30 seconds with an amplifier of 2, you wo
     - Duration: 30
     - Amplifier: 2
 ```
+This would give the player a random potion effect for 30 seconds with an amplifier of 2.
 
 ### GiveItem
 Gives an item to the player.
@@ -56,11 +56,9 @@ Gives an item to the player.
 * `Item`: Specifies the item to give to the player. It must be a valid Material value from [Bukkit Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or `RANDOM` to randomly select an item. Example: `DIAMOND_SWORD`, `APPLE`, `RANDOM`.
 
 **Example:**
-To give the player a random effect for 30 seconds with an amplifier of 2, you would use the following redeem:
 ```
-- Give me a random potion effect!
-    - Reward: PotionEffect
-    - Effect: RANDOM
-    - Duration: 30
-    - Amplifier: 2
+- Give me a diamond sword!
+   - Reward: GiveItem
+   - Item: DIAMOND_SWORD
 ```
+This would give the player a diamond sword when the redeem is used.
