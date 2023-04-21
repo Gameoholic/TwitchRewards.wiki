@@ -9,7 +9,7 @@ The redeems are formatted as follows:
   - Parameter1: Value
   - Parameter2: Value
 ```
-`RewardTitle` must match the reward title on your Twitch channel.
+`RedeemTitle` must match the reward title on your Twitch channel.
 
 `RewardType` must be selected from the following list of rewards:
 * SpawnEntity
