@@ -20,11 +20,13 @@ Upon running the command `/startredeems` for the first time you'll receive the f
 
 ![image](https://user-images.githubusercontent.com/30177004/233658102-d227632c-70b4-4aac-9aa2-2518b870782d.png)
 
-Follow the instructions on-screen.
+Follow the instructions on-screen:
+1. Go to [https://twitchtokengenerator.com/](https://twitchtokengenerator.com/)
+2. Select `Custom Scope Token`.
 
 ![vXEevLA - Imgur](https://user-images.githubusercontent.com/30177004/233658923-7ee9f0dd-c636-4525-a29b-3e877a6609d9.png)
 
-a
+3. Scroll down and enable `channel:read:redemptions`.
 
 ![image](https://user-images.githubusercontent.com/30177004/233659060-5ceda4ac-03f7-4e8f-b0c0-42ac3cb67ff4.png)
 
