@@ -25,3 +25,14 @@ The RewardType value must be selected from the following list of rewards:
 * NoBreaking
 * NoPlacing
 * AddToWhitelist
+
+Some rewards have additional parameters which are explained below along with examples.
+
+# Rewards
+
+## PotionEffect
+This redeem gives a potion effect to the player.
+Parameters:
+* `Effect`: This parameter specifies the type of potion effect to give to the player. It must be set to a value from the [PotionEffectType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) class or RANDOM.
+* `Duration`: This parameter specifies the duration of the potion effect in seconds. It must be set to a positive number or RANDOM.
+* `Amplifier`: This parameter specifies the strength of the potion effect. It must be set to a positive number or RANDOM.
