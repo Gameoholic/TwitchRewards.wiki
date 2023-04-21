@@ -213,7 +213,7 @@ Makes the player unable to place blocks for a specified amount of time.
 This would make the player unable to place blocks for 60 seconds.
 
 ### AddToWhitelist
-Adds the player to the server's whitelist for a specified amount of time.
+Adds the player to the server's whitelist for a specified amount of time. The timer starts counting down the moment they redeem it. They are teleported to the streamer upon joining the server.
 
 **Parameters:**
 
