@@ -44,3 +44,7 @@ Follow the instructions on-screen:
 
 Run `/setclientid <client ID here>` and `/setaccesstoken <access token here>`.
 
+6. Run `/setstreamer <streamer username here>` and `/setredeemplayer` <your Minecraft username here>. 
+
+If you want multiple players to be affected by the redeems, run `/setredeemplayer <Minecraft usernames here, separated by spaces>`.
+For example: `/setredeemplayer Gameoholic_ Alex123`. In this case, both `Gameoholic_` and `Alex123` will be affected by redeems.
