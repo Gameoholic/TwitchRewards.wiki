@@ -1,5 +1,3 @@
-# Commands
-
 ## /setclientid
 Usage: /setclientid <CLIENT ID>
 Sets the Client ID for linking Twitch.
