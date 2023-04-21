@@ -1,5 +1,5 @@
 **Twitch Rewards**
-
+---
 A 1.19 Spigot plugin designed for streamers who want to engage their audience. Allows you to create custom channel redeems that affect you in-game. It's easy and configurable.
 
 
