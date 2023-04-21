@@ -1,25 +1,25 @@
 ## /setclientid
-Usage: /setclientid <CLIENT ID>
+Usage: `/setclientid <CLIENT ID>`
 
 Sets the Client ID for linking Twitch.
 
 ## /setaccesstoken
-Usage: /setaccesstoken <ACCESS TOKEN>
+Usage: `/setaccesstoken <ACCESS TOKEN>`
 
 Sets the Access Token for linking Twitch.
 
 ## /redeemsstatus
-Usage: /setaccesstoken
+Usage: `/setaccesstoken`
 
 Sends the Twitch Client status.
 
 ## /setstreamer
-Usage: /setstreamer <Twitch username>
+Usage: `/setstreamer <Twitch username>`
 
 Sets the Twitch Streamer.
 
 ## /setredeemplayer
-Usage: /setredeemplayer <Minecraft username/s>
+Usage: `/setredeemplayer <Minecraft username/s>`
 
 Sets the players whom you want redeems to affect in-game.
 
@@ -29,16 +29,16 @@ For example: `/setredeemplayer Gameoholic_ Alex123`. In this case, both `Gameoho
 In this case: `/setredeemplayer Gameoholic_` only Gameoholic will be affected.
 
 ## /startredeems
-Usage: /setaccesstoken
+Usage: `/setaccesstoken`
 
 Sends the Twitch Client status.
 
 ## /pauseredeems
-Usage: /pauseredeems
+Usage: `/pauseredeems`
 
 Pauses the Twitch Client. **WARNING: This command isn't fully supported yet, it's better to restart the server instead.**
 
 ## /testredeem
-Usage: /testredeem <redeem title>
+Usage: `/testredeem <redeem title>`
 
 Activates the specified redeem.
