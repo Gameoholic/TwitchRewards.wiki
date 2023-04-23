@@ -215,16 +215,18 @@ Makes the player unable to place blocks for a specified amount of time.
 This would make the player unable to place blocks for 60 seconds.
 
 ### AddToWhitelist
-Adds the player to the server's whitelist for a specified amount of time. The timer starts counting down the moment they redeem it. They are teleported to the streamer upon joining the server.
+Adds the player to the server's whitelist for a specified amount of time. The timer starts counting down the moment they redeem it. They are teleported to the streamer upon joining the server and are given an item that allows them to teleport to the streamer.
 
 **Parameters:**
 
 * `WhitelistDuration`: Specifies the amount of time in seconds to add the player to the server's whitelist. It must be set to a positive number or `RANDOM`.
+* `TeleportCooldown`: Specifies the cooldown of the player's teleportation compass. It must be set to a positive number or `RANDOM`.
 
 **Example:**
 ```
 - Add to whitelist
     - Reward: AddToWhitelist
     - WhitelistDuration: 300
+    - TeleportCooldown: 60
 ```
-This would add the player to the server's whitelist for 5 minutes.
+This would add the player to the server's whitelist for 5 minutes, and allow them to teleport to the streamer every minute.
