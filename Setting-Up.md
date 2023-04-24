@@ -45,7 +45,7 @@ Follow the following instructions:
 
 Run `/setclientid <client ID here>` and `/setaccesstoken <access token here>`.
 
-**Step 6 needs to be done for every streamer you want to listen to redeems from:**
+**Step 6 needs to be done for every streamer you want to listen to redeems on:**
 
 6. Run `/addstreamer <twitch streamer username>` and `/setredeemplayers <your Minecraft username here>`. 
 
