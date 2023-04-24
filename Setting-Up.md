@@ -14,7 +14,7 @@ After editing the config file, use `/reload` to apply the changes, or restart th
 
 If you received an error instead, see [Handling Errors](https://github.com/Gameoholic/TwitchRewards/wiki/Handling-Errors).
 
-You may test redeems by doing `/testredeem <streamer twitch username> <redeem title>`
+You may test redeems by running `/testredeem <streamer twitch username> <redeem title>`.
 
 # Linking to Twitch
 This part will only take a minute, it's simpler than it looks :)
