@@ -13,15 +13,19 @@ Usage: `/setaccesstoken`
 
 Sends the Twitch Client status.
 
-## /setstreamer
-Usage: `/setstreamer <Twitch username>`
+## /addstreamer
+Usage: `/addstreamer <Twitch username>`
 
-Sets the Twitch Streamer.
+Adds a Twitch Streamer.
+## /removestreamer
+Usage: `/removestreamer <Twitch username>`
 
-## /setredeemplayer
-Usage: `/setredeemplayer <Minecraft username/s>`
+Removes a Twitch Streamer.
 
-Sets the players whom you want redeems to affect in-game.
+## /setredeemplayers
+Usage: `/setredeemplayers <Minecraft username/s>`
+
+Sets the players whom you want the streamer's redeems to affect in-game.
 
 If you want multiple players to be affected by the redeems, run `/setredeemplayer <Minecraft usernames here, separated by spaces>`.
 
