@@ -8,7 +8,7 @@ Before setting up the plugin, you must edit the *config* file to set your redeem
 
 See [Editing the Config file](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file)
 
-After editing the config file, use `/reload` to apply the changes. If all goes well, you will see the following messages in chat: 
+After editing the config file, use `/reload` to apply the changes, or restart the server (restarting is the safer option). If all goes well, you will see the following messages in chat: 
 
 ![image](https://user-images.githubusercontent.com/30177004/234111329-996e5dc8-3428-4f1f-b45e-0cece83e5580.png)
 
