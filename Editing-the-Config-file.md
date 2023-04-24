@@ -1,8 +1,32 @@
-# Redeems Guide
+# Overview
 
 The `config.yml` file is located in `plugins\TwitchRewards` (start the server first for it to appear). Open it with your favorite text editor.
 
-For examples on config files go to the RedeemTemplates folder (it's in the source code). The plugin generates a config file with some redeems by default.
+This file is what lets you customize redeems and some additional settings that you cannot do with commands.
+Note that for changes you make to take effect you must save the file and **restart** the server.
+
+# Redeem Sound
+To change the sound that plays when a redeem goes through, change the value of `Sound` to a sound from [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html).
+
+By default, it's `Sound: BLOCK_GLASS_BREAK `
+
+# Redeem Messages
+To change the message that gets sent when a redeem goes through, change the value of `RedeemMessage`.
+
+To use color codes, insert an `&` along with a [Minecraft Color Code](https://www.digminecraft.com/lists/color_list_pc.php). For example, doing `&e` will change the color to yellow.
+
+There are some arguments you can use:
+* STREAMER_USERNAME: The Twitch username of the streamer
+* ACTIVATOR_USERNAME: The Twitch username of the user who redeemed the redeem
+* REDEEM_TITLE: The title of the redeem
+* POINTS: The amount of channel points the redeem costed
+* MESSAGE: The message that the user provided with the redeem. Will be formatted like this: "Message here". In case a message wasn't provided, it'll be blank.
+
+Recommended value for if you're streaming alone: `"&eACTIVATOR_USERNAME activated &bREDEEM_TITLE &efor POINTS points. MESSAGE"`
+Recommended value for multiple streamers: `"&aSTREAMER_USERNAME: &eACTIVATOR_USERNAME activated &bREDEEM_TITLE &efor POINTS points. MESSAGE"`
+
+# Redeems Guide
+For redeem examples go to the [RedeemTemplates](https://github.com/Gameoholic/TwitchRewards/tree/main/RedeemTemplates) folder. The plugin generates a config file with some redeems and settings by default.
 
 The redeems are formatted as follows:
 ```
