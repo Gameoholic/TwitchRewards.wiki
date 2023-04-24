@@ -21,9 +21,9 @@ This part will only take a minute, it's simpler than it looks :)
 
 Upon running the command `/startredeems` for the first time you'll receive the following message:
 
-![image](https://user-images.githubusercontent.com/30177004/233658102-d227632c-70b4-4aac-9aa2-2518b870782d.png)
+![image](https://user-images.githubusercontent.com/30177004/234112065-b5a38d87-076a-4107-9e5e-98e2ae206dde.png)
 
-Follow the instructions on-screen:
+Follow the following instructions:
 1. Go to [https://twitchtokengenerator.com/](https://twitchtokengenerator.com/)
 2. Select `Custom Scope Token`.
 
@@ -45,21 +45,37 @@ Follow the instructions on-screen:
 
 Run `/setclientid <client ID here>` and `/setaccesstoken <access token here>`.
 
-6. Run `/setstreamer <streamer username here>` and `/setredeemplayer <your Minecraft username here>`. 
+**Step 6 needs to be done for every streamer you want to listen to redeems from:**
 
-If you want multiple players to be affected by the redeems, run `/setredeemplayer <Minecraft usernames here, separated by spaces>`.
-For example: `/setredeemplayer Gameoholic_ Alex123`. In this case, both `Gameoholic_` and `Alex123` will be affected by redeems.
+6. Run `/addstreamer <twitch streamer username>` and `/setredeemplayers <your Minecraft username here>`. 
 
-7. Run `/startredeems`. If all goes well, you will receive a message like this:
-![image](https://user-images.githubusercontent.com/30177004/233662724-e7753aec-ba35-4ca4-abbf-f9672c4ff915.png)
+If you want multiple players to be affected by the redeems, run `/setredeemplayers <Minecraft usernames here, separated by spaces>`.
+For example: 
+`/addstreamer ph1lza`
+
+`/setredeemplayers Gameoholic_ Alex123`
+
+In this example, every time someone redeems their channel points on `Ph1lza`'s channel, both `Gameoholic_` and `Alex123` will be affected.
+
+7. Run `/startredeems`. You will be asked to confirm whether your streamer setup is correct:
+
+![image](https://user-images.githubusercontent.com/30177004/234113255-97b58d08-6f8c-4226-b6fc-0688fa5306e4.png)
+
+If you want to remove a streamer, simply type `/removestreamer <twitch username>`.
+
+To start listening for redeems, type `/startredeems` again.
+
+If all goes well, you will receive the following message:
+
+![image](https://user-images.githubusercontent.com/30177004/234113457-d2938243-bce0-43d7-94d2-236101c3395f.png)
 
 If you received an error instead, see [Handling Errors](https://github.com/Gameoholic/TwitchRewards/wiki/Handling-Errors).
 
 
-**And that's it! The plugin is now linked to your Twitch channel and redeems should come through.**
+**And that's it! The plugin is now linked to your Twitch account, and redeems will start coming through.**
 
 This process only needs to be done once. If you restart the server just run `/startredeems` again :)
 
-_Note: If you want to change the streamer, target another player or make changes to the config file, you must restart the server for the changes to take effect._
+_Note: If you want to change the streamer, target another player or make changes to the config file after running `/startredeems`, you must restart the server first._
 
 See [Commands](Commands) for more information.
