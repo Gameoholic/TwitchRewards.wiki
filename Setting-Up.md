@@ -51,6 +51,7 @@ Run `/setclientid <client ID here>` and `/setaccesstoken <access token here>`.
 
 If you want multiple players to be affected by the redeems, run `/setredeemplayers <Minecraft usernames here, separated by spaces>`.
 For example: 
+
 `/addstreamer ph1lza`
 
 `/setredeemplayers Gameoholic_ Alex123`
