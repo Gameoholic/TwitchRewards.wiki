@@ -4,7 +4,7 @@ The plugin is for versions 1.19+ and requires a Spigot server. To download the `
 Put the `.jar` file in your plugins folder, and restart your server. To see if the plugin is installed try running the command `/startredeems`.
 
 # Customizing your redeems
-Before setting up the plugin, you must edit the *config* file to set your redeems and customize them.
+Before setting up the plugin, you _must_ edit the *config* file to set your redeems and customize them.
 
 See [Editing the Config file](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file)
 
