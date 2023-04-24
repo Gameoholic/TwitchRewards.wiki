@@ -23,9 +23,11 @@ There are some arguments you can use:
 * MESSAGE: The message that the user provided with the redeem. Will be formatted like this: "Message here". In case a message wasn't provided, it'll be blank.
 
 Recommended value for if you're streaming alone: 
+
 `"&eACTIVATOR_USERNAME activated &bREDEEM_TITLE &efor POINTS points. MESSAGE"`
 
 Recommended value for multiple streamers: 
+
 `"&aSTREAMER_USERNAME: &eACTIVATOR_USERNAME activated &bREDEEM_TITLE &efor POINTS points. MESSAGE"` (default)
 
 This is how the default option looks on Minecraft:
