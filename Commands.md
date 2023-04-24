@@ -36,7 +36,7 @@ In this case: `/setredeemplayers Gameoholic_` only Gameoholic will be affected.
 ## /startredeems
 Usage: `/setaccesstoken`
 
-Sends the Twitch Client status.
+Starts listening for redeems.
 
 ## /pauseredeems
 Usage: `/pauseredeems`
