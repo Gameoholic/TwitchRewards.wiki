@@ -27,10 +27,11 @@ Usage: `/setredeemplayers <Minecraft username/s>`
 
 Sets the players whom you want the streamer's redeems to affect in-game.
 
-If you want multiple players to be affected by the redeems, run `/setredeemplayer <Minecraft usernames here, separated by spaces>`.
+You should run `/addstreamer` first.
+If you want multiple players to be affected by the redeems, run `/setredeemplayers <Minecraft usernames here, separated by spaces>`.
 
-For example: `/setredeemplayer Gameoholic_ Alex123`. In this case, both `Gameoholic_` and `Alex123` will be affected by redeems.
-In this case: `/setredeemplayer Gameoholic_` only Gameoholic will be affected.
+For example: `/setredeemplayers Gameoholic_ Alex123`. In this case, both `Gameoholic_` and `Alex123` will be affected by redeems.
+In this case: `/setredeemplayers Gameoholic_` only Gameoholic will be affected.
 
 ## /startredeems
 Usage: `/setaccesstoken`
