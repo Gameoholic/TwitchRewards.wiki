@@ -43,6 +43,6 @@ Usage: `/pauseredeems`
 Pauses the Twitch Client. **WARNING: This command isn't fully supported yet, it's better to restart the server instead.**
 
 ## /testredeem
-Usage: `/testredeem <redeem title>`
+Usage: `/testredeem <streamer username> <redeem title>`
 
 Activates the specified redeem.
