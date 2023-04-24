@@ -62,7 +62,7 @@ The redeems are formatted as follows:
 * NoPlacing
 * AddToWhitelist
 
-Some rewards have additional parameters which are explained below along with examples.
+Most rewards have additional parameters which are explained below along with examples.
 
 # Reward Types
 
@@ -253,7 +253,7 @@ Adds the player to the server's whitelist for a specified amount of time. The ti
 **Parameters:**
 
 * `WhitelistDuration`: Specifies the amount of time in seconds to add the player to the server's whitelist. It must be set to a positive number or `RANDOM`.
-* `TeleportCooldown`: Specifies the cooldown of the player's teleportation compass. It must be set to a positive number or `RANDOM`.
+* `TeleportCooldown`: Specifies the cooldown of the player's teleportation compass. It must be set to a positive number or `RANDOM`. If set to `-1`, the player won't be given a teleportation compass.
 
 **Example:**
 ```
