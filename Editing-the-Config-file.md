@@ -5,7 +5,9 @@ The `config.yml` file is located in `plugins\TwitchRewards` (start the server fi
 This file is what lets you customize redeems and some additional settings that you cannot do with commands.
 Note that for changes you make to take effect you must save the file and **restart** the server.
 
-The redeem sound and redeem messages are optional, please see [Redeems Guide](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeems-guide)
+This article is split into:
+* [Redeem Sound](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeem-sound)
+* [Redeems Guide](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeems-guide)
 
 # Redeem Sound
 To change the sound that plays when a redeem goes through, change the value of `Sound` to a sound from [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html).
