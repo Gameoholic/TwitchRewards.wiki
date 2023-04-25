@@ -1,1 +1,1 @@
-test
+[Setting Up](https://github.com/Gameoholic/TwitchRewards/wiki/Setting-Up)
