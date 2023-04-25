@@ -8,7 +8,7 @@ Note that for changes you make to take effect you must save the file and **resta
 This article is split into 3 things you can customize:
 * [Redeem Sound](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeem-sound) `(optional)`
 * [Redeem Messages](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeem-messages) `(optional)`
-* [Redeems Customization](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeems-guide)
+* [Redeems Customization](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeems-customization)
 
 # Redeem Sound
 To change the sound that plays when a redeem goes through, change the value of `Sound` to a sound from [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html).
