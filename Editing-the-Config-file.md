@@ -5,10 +5,10 @@ The `config.yml` file is located in `plugins\TwitchRewards` (start the server fi
 This file is what lets you customize redeems and some additional settings that you cannot do with commands.
 Note that for changes you make to take effect you must save the file and **restart** the server.
 
-This article is split into:
+This article is split into 3 things you can customize:
 * [Redeem Sound](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeem-sound) `(optional)`
 * [Redeem Messages](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeem-messages) `(optional)`
-* [Redeems Guide](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeems-guide)
+* [Redeems Customization](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeems-guide)
 
 # Redeem Sound
 To change the sound that plays when a redeem goes through, change the value of `Sound` to a sound from [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html).
@@ -39,7 +39,7 @@ This is how the default option looks on Minecraft:
 ![image](https://user-images.githubusercontent.com/30177004/234110246-37e6ddee-2dc6-4f9a-b26d-25e4ea35cb2a.png)
 
 
-# Redeems Guide
+# Redeems Customization
 For redeem examples go to the [RedeemTemplates](https://github.com/Gameoholic/TwitchRewards/tree/main/RedeemTemplates) folder. The plugin generates a config file with some redeems and settings by default.
 
 The redeems are formatted as follows:
