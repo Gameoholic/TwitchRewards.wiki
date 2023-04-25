@@ -6,8 +6,8 @@ This file is what lets you customize redeems and some additional settings that y
 Note that for changes you make to take effect you must save the file and **restart** the server.
 
 This article is split into:
-* [Redeem Sound](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeem-sound) (optional)
-* [Redeem Messages](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeem-messages) (optional)
+* [Redeem Sound](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeem-sound) `(optional)`
+* [Redeem Messages](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeem-messages) `(optional)`
 * [Redeems Guide](https://github.com/Gameoholic/TwitchRewards/wiki/Editing-the-Config-file#redeems-guide)
 
 # Redeem Sound
