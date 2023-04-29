@@ -14,7 +14,7 @@ Used by Streamer mightybrothers1: https://twitter.com/mightybrothers2/status/164
 ---
 + Easy to set up
     - Just one command is all it takes! (almost)
-+ 14 configurable reward types
++ 16 configurable reward types, including unique redeem rewards such as Air Drops and being added to the whitelist
 + Multiple streamer support
     - Have everybody's chats' redeems affect every player! (only if you want to, it's very chaotic!)
 + Affect multiple players at the same time
