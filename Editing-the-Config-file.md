@@ -142,8 +142,8 @@ Drops the player's held item.
 
 **Example:**
 ```
-  - Drop item in hand:
-      - Reward: DropItem
+- Drop item in hand:
+    - Reward: DropItem
 ```
 This would drop the player's held item.
 
