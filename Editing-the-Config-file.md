@@ -66,6 +66,8 @@ The redeems are formatted as follows:
 * NoBreaking
 * NoPlacing
 * AddToWhitelist
+* AirDrop
+* TNTRun
 
 Most rewards have additional parameters which are explained below along with examples.
 
@@ -134,6 +136,16 @@ Launches the player in a random direction.
     - Velocity: RANDOM
 ```
 This would launch the player in a random direction with a random velocity.
+
+### DropItem
+Drops the player's held item.
+
+**Example:**
+```
+  - Drop item in hand:
+      - Reward: DropItem
+```
+This would drop the player's held item.
 
 ### DropInventory
 Drops the player's entire inventory.
