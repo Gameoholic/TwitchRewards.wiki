@@ -268,3 +268,37 @@ Adds the player to the server's whitelist for a specified amount of time. The ti
     - TeleportCooldown: 60
 ```
 This would add the player to the server's whitelist for 5 minutes, and allow them to teleport to the streamer every minute.
+
+### AirDrop
+Spawns an Air Drop on the player, which contains various helpful items. Air Drops come in 5 rarities: `COMMON`, `UNCOMMON`, `RARE`, `EPIC` and `LEGENDARY`. The items' usefulness and their amount depends on the rarity of the Air Drop. It is recommended to test them out in-game to make sure their point costs are balanced, especially with the `EPIC` and `LEGENDARY` Air Drops.
+
+https://user-images.githubusercontent.com/30177004/235292714-21b55e21-286c-48d9-8b07-e29de8a87f47.mp4
+
+**Parameters:**
+
+* `AirDropRarity`: Specifies the Air Drop's rarity. Must be one of the following values: `COMMON`, `UNCOMMON`, `RARE`, `EPIC`, `LEGENDARY` or `RANDOM`.
+
+**Example:**
+```
+- Spawn Air Drop [Legendary Quality]:
+    - Reward: AirDrop
+    - AirDropRarity: LEGENDARY
+```
+This would spawn a Legendary Air Drop on the player, which would most likely contain very good items.
+
+### TNTRun
+Activates TNT Run mode for a specified amount of time. When it's activated, blocks below the player will disappear after a short period of time, which is also specified.
+
+**Parameters:**
+
+* `BlockDisappearDelay`: Specifies how long it takes for the blocks below the player to disappear. Must be a whole or decimal number above 0. Recommended value is `0.5`.
+* `TNTRunDuration`: Specifies how long TNT Run mode lasts for. Must be a whole number above 0.
+
+**Example:**
+```
+- Activate TNT Run:
+    - Reward: TNTRun
+    - BlockDisappearDelay: 0.5
+    - TNTRunDuration: 60
+```
+This would activate TNT Run mode for the player for 60 seconds, meaning blocks will disappear below the player, half a second after stepping on them.
