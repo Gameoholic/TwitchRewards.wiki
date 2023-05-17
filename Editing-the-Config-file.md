@@ -82,7 +82,7 @@ Gives a potion effect to the player.
 * `Amplifier`: This parameter specifies the strength of the potion effect. It must be set to a number between 1-255 or `RANDOM`.
 
 **Example:**
-```
+```yml
 - Give me a random potion effect!
     - Reward: PotionEffect
     - Effect: RANDOM
@@ -98,7 +98,7 @@ Gives an item to the player.
 * `Item`: Specifies the item to give to the player. It must be a valid Material value from [Bukkit Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) or `RANDOM`. Examples: `DIAMOND_SWORD`, `APPLE`, `RANDOM`.
 
 **Example:**
-```
+```yml
 - Give me a diamond sword!
    - Reward: GiveItem
    - Item: DIAMOND_SWORD
@@ -114,7 +114,7 @@ Spawns a mob on the player.
 * `Count`: Specifies the number of entities to spawn on the player. It must be set to a positive number or `RANDOM`.
 
 **Example:**
-```
+```yml
 - Spawn a random mob on me!
     - Reward: SpawnEntity
     - Entity: RANDOM
@@ -130,7 +130,7 @@ Launches the player in a random direction.
 * `Velocity`: Specifies the velocity at which to launch the player. It must be set to a number or `RANDOM`.
 
 **Example:**
-```
+```yml
 - Launch me!
     - Reward: Launch
     - Velocity: RANDOM
@@ -141,7 +141,7 @@ This would launch the player in a random direction with a random velocity.
 Drops the player's held item.
 
 **Example:**
-```
+```yml
 - Drop item in hand:
     - Reward: DropItem
 ```
@@ -151,7 +151,7 @@ This would drop the player's held item.
 Drops the player's entire inventory.
 
 **Example:**
-```
+```yml
 - Drop my inventory!
     - Reward: DropInventory
 ```
@@ -165,7 +165,7 @@ Prevents the player from switching their selected hotbar slot for a specified am
 * `Time`: Specifies the amount of time in seconds to lock the hotbar slot. It must be set to a positive number or `RANDOM`.
 
 **Example:**
-```
+```yml
 - Lock my hotbar slot for 15 seconds
     - Reward: LockInventorySlot
     - Time: 15
@@ -181,7 +181,7 @@ Teleports the player to the sky and makes them clutch with an item.
 * `Height`: Specifies the height in blocks to teleport the player to the sky. It must be set to a positive number or `RANDOM`.
 
 **Example:**
-```
+```yml
 - Make me clutch
     - Reward: ClutchChallenge
     - ClutchItem: RANDOM
@@ -197,7 +197,7 @@ Makes the player invulnerable to damage for a specified amount of time.
 * `GodModeDuration`: Specifies the amount of time in seconds to make the player invulnerable. It must be set to a positive number or `RANDOM`.
 
 **Example:**
-```
+```yml
 - God Mode
     - Reward: GodMode
     - GodModeDuration: 10
@@ -212,7 +212,7 @@ Makes the player able to fly for a specified amount of time.
 * `FlightDuration`: Specifies the amount of time in seconds to allow the player to fly. It must be set to a positive number or RANDOM.
 
 **Example:**
-```
+```yml
 - Give me flight
     - Reward: Flight
     - FlightDuration: 20
@@ -227,7 +227,7 @@ Makes the player unable to craft for a specified amount of time.
 * `FlightDuration`: Specifies the amount of time in seconds to make the player unable to craft. It must be set to a positive number or `RANDOM`.
 
 **Example:**
-```
+```yml
 - No crafting
     - Reward: NoCrafting
     - NoCraftingDuration: 50
@@ -242,7 +242,7 @@ Makes the player unable to break blocks for a specified amount of time.
 * `NoBreakingDuration`: Specifies the amount of time in seconds to make the player unable to break blocks. It must be set to a positive number or `RANDOM`.
 
 **Example:**
-```
+```yml
 - No breaking
     - Reward: NoBreaking
     - NoBreakingDuration: 30
@@ -257,7 +257,7 @@ Makes the player unable to place blocks for a specified amount of time.
 * `NoPlacingDuration`: Specifies the amount of time in seconds to make the player unable to place blocks. It must be set to a positive number or `RANDOM`.
 
 **Example:**
-```
+```yml
 - No placing
     - Reward: NoPlacing
     - NoPlacingDuration: 60
@@ -273,7 +273,7 @@ Adds the player to the server's whitelist for a specified amount of time. The ti
 * `TeleportCooldown`: Specifies the cooldown of the player's teleportation compass. It must be set to a positive number or `RANDOM`. If set to `-1`, the player won't be given a teleportation compass.
 
 **Example:**
-```
+```yml
 - Add to whitelist
     - Reward: AddToWhitelist
     - WhitelistDuration: 300
@@ -291,7 +291,7 @@ https://user-images.githubusercontent.com/30177004/235292714-21b55e21-286c-48d9-
 * `AirDropRarity`: Specifies the Air Drop's rarity. Must be one of the following values: `COMMON`, `UNCOMMON`, `RARE`, `EPIC`, `LEGENDARY` or `RANDOM`.
 
 **Example:**
-```
+```yml
 - Spawn Air Drop [Legendary Quality]:
     - Reward: AirDrop
     - AirDropRarity: LEGENDARY
@@ -307,7 +307,7 @@ Activates TNT Run mode for a specified amount of time. When it's activated, bloc
 * `TNTRunDuration`: Specifies how long TNT Run mode lasts for. Must be a whole number above 0.
 
 **Example:**
-```
+```yml
 - Activate TNT Run:
     - Reward: TNTRun
     - BlockDisappearDelay: 0.5
