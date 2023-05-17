@@ -43,7 +43,7 @@ This is how the default option looks on Minecraft:
 For redeem examples go to the [RedeemTemplates](https://github.com/Gameoholic/TwitchRewards/tree/main/RedeemTemplates) folder. The plugin generates a config file with some redeems and settings by default.
 
 The redeems are formatted as follows:
-```
+```yml
 - RedeemTitle
   - Reward: RewardType
   - Parameter1: Value
