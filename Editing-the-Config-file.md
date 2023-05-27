@@ -62,6 +62,7 @@ The redeems are formatted as follows:
 * LockInventorySlot
 * ClutchChallenge
 * GodMode
+* Invincibility
 * Flight
 * NoCrafting
 * NoBreaking
