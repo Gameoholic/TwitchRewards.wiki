@@ -56,6 +56,7 @@ The redeems are formatted as follows:
 * PotionEffect
 * Launch
 * DropItem
+* RemoveItem
 * DropInventory
 * GiveItem
 * LockInventorySlot
@@ -146,6 +147,16 @@ Drops the player's held item.
     - Reward: DropItem
 ```
 This would drop the player's held item.
+
+### RemoveItem
+Drops the player's held item.
+
+**Example:**
+```yml
+- Remove My Item:
+    - Reward: RemoveItem
+```
+This would completely remove the player's held item.
 
 ### DropInventory
 Drops the player's entire inventory.
@@ -305,6 +316,7 @@ Activates TNT Run mode for a specified amount of time. When it's activated, bloc
 
 * `BlockDisappearDelay`: Specifies how long it takes for the blocks below the player to disappear. Must be a whole or decimal number above 0. Recommended value is `0.5`.
 * `TNTRunDuration`: Specifies how long TNT Run mode lasts for. Must be a whole number above 0.
+* `TNTRunRadius`: Specifies the radius of the blocks destroyed below the player. Must be a whole number above 0. Recommended to keep between 1-3
 
 **Example:**
 ```yml
@@ -312,5 +324,6 @@ Activates TNT Run mode for a specified amount of time. When it's activated, bloc
     - Reward: TNTRun
     - BlockDisappearDelay: 0.5
     - TNTRunDuration: 60
+    - TNTRunRadius: 1
 ```
 This would activate TNT Run mode for the player for 60 seconds, meaning blocks will disappear below the player, half a second after stepping on them.
