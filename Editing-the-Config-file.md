@@ -85,7 +85,7 @@ Gives a potion effect to the player.
 
 **Example:**
 ```yml
-- Give me a random potion effect!
+- Give me a random potion effect!:
     - Reward: PotionEffect
     - Effect: RANDOM
     - Duration: 30
@@ -101,7 +101,7 @@ Gives an item to the player.
 
 **Example:**
 ```yml
-- Give me a diamond sword!
+- Give me a diamond sword!:
    - Reward: GiveItem
    - Item: DIAMOND_SWORD
 ```
@@ -117,7 +117,7 @@ Spawns a mob on the player.
 
 **Example:**
 ```yml
-- Spawn a random mob on me!
+- Spawn a random mob on me!:
     - Reward: SpawnEntity
     - Entity: RANDOM
     - Count: 3
@@ -133,7 +133,7 @@ Launches the player in a random direction.
 
 **Example:**
 ```yml
-- Launch me!
+- Launch me!:
     - Reward: Launch
     - Velocity: RANDOM
 ```
@@ -164,7 +164,7 @@ Drops the player's entire inventory.
 
 **Example:**
 ```yml
-- Drop my inventory!
+- Drop my inventory!:
     - Reward: DropInventory
 ```
 This would drop the player's entire inventory.
@@ -178,7 +178,7 @@ Prevents the player from switching their selected hotbar slot for a specified am
 
 **Example:**
 ```yml
-- Lock my hotbar slot for 15 seconds
+- Lock my hotbar slot for 15 seconds:
     - Reward: LockInventorySlot
     - Time: 15
 ```
@@ -194,7 +194,7 @@ Teleports the player to the sky and makes them clutch with an item.
 
 **Example:**
 ```yml
-- Make me clutch
+- Make me clutch:
     - Reward: ClutchChallenge
     - ClutchItem: RANDOM
     - Height: 100
@@ -210,7 +210,7 @@ Makes the player invulnerable to damage and able to fly for a specified amount o
 
 **Example:**
 ```yml
-- God Mode
+- God Mode:
     - Reward: GodMode
     - GodModeDuration: 10
 ```
@@ -225,7 +225,7 @@ Makes the player invulnerable to damage for a specified amount of time.
 
 **Example:**
 ```yml
-- Invincibility
+- Invincibility:
     - Reward: Invincibility
     - InvincibilityDuration: 10
 ```
@@ -240,7 +240,7 @@ Makes the player able to fly for a specified amount of time.
 
 **Example:**
 ```yml
-- Give me flight
+- Give me flight:
     - Reward: Flight
     - FlightDuration: 20
 ```
@@ -255,7 +255,7 @@ Makes the player unable to craft for a specified amount of time.
 
 **Example:**
 ```yml
-- No crafting
+- No crafting:
     - Reward: NoCrafting
     - NoCraftingDuration: 50
 ```
@@ -270,7 +270,7 @@ Makes the player unable to break blocks for a specified amount of time.
 
 **Example:**
 ```yml
-- No breaking
+- No breaking:
     - Reward: NoBreaking
     - NoBreakingDuration: 30
 ```
@@ -285,7 +285,7 @@ Makes the player unable to place blocks for a specified amount of time.
 
 **Example:**
 ```yml
-- No placing
+- No placing:
     - Reward: NoPlacing
     - NoPlacingDuration: 60
 ```
@@ -301,7 +301,7 @@ Adds the player to the server's whitelist for a specified amount of time. The ti
 
 **Example:**
 ```yml
-- Add to whitelist
+- Add to whitelist:
     - Reward: AddToWhitelist
     - WhitelistDuration: 300
     - TeleportCooldown: 60
