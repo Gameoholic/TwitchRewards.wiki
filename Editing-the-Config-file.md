@@ -111,7 +111,7 @@ Spawns a mob on the player.
 
 **Parameters:**
 
-* `Entity`: Specifies the type of entity to spawn on the player. It must be set to a value from [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) or `RANDOM`. Examples: `ZOMBIE`, `CREEPER`, `RANDOM`.
+* `Entity`: Specifies the type of entity to spawn on the player. It must be set to a value from [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html), `RANDOM` `RANDOM_GOOD` or `RANDOM_BAD`. Examples: `ZOMBIE`, `CREEPER`, `RANDOM`.
 * `Count`: Specifies the number of entities to spawn on the player. It must be set to a positive number or `RANDOM`.
 
 **Example:**
@@ -201,17 +201,32 @@ Teleports the player to the sky and makes them clutch with an item.
 This would teleport the player 100 blocks up and give them a random item to clutch with.
 
 ### GodMode
-Makes the player invulnerable to damage for a specified amount of time.
+Makes the player invulnerable to damage and able to fly for a specified amount of time.
 
 **Parameters:**
 
-* `GodModeDuration`: Specifies the amount of time in seconds to make the player invulnerable. It must be set to a positive number or `RANDOM`.
+* `GodModeDuration`: Specifies the amount of time in seconds to make the player have god mode. It must be set to a positive number or `RANDOM`.
 
 **Example:**
 ```yml
 - God Mode
     - Reward: GodMode
     - GodModeDuration: 10
+```
+This would make the player invulnerable and able to fly for 10 seconds.
+
+### Invincibility
+Makes the player invulnerable to damage for a specified amount of time.
+
+**Parameters:**
+
+* `InvincibilityDuration`: Specifies the amount of time in seconds to make invincible. It must be set to a positive number or `RANDOM`.
+
+**Example:**
+```yml
+- Invincibility
+    - Reward: Invincibility
+    - InvincibilityDuration: 10
 ```
 This would make the player invulnerable for 10 seconds.
 
